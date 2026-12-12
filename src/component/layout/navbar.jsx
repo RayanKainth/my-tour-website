@@ -30,8 +30,8 @@ const Navbar = () => {
   const navLinks = [
     { name: "TOURS", path: "/tours" },
     { name: "ABOUT US", path: "/about" },
-    { name: "OUR STYLE", path: "/our-style" },
-    { name: "PRIVATE TOURS", path: "/private-tours" },
+    { name: "OUR STYLE", path: "/ourstyle" },
+    { name: "PRIVATE TOURS", path: "/privatetours" },
     { name: "PAST TOURS", path: "/past-tours" },
     { name: "CONTACT US", path: "/contact" },
   ];

@@ -5,6 +5,7 @@ import Grouptour from "./grouptour";
 import Map from "./map";
 import Moretours from "./moretours";
 import Reviews from "./reviews";
+import Question from "./question";
 import { Link } from 'react-router-dom';
 // import Tourist from "./tourist";
 
@@ -178,6 +179,7 @@ const Home = () => {
       <Map />
       <Moretours />
       <Reviews />
+      <Question/>
       {/* <Tourist /> */}
     </>
   )

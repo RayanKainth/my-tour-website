@@ -1,6 +1,6 @@
 import TourProps from "./shared/tourprops";
 
-const ToursData = [
+export const ToursData = [
   { id: 1, image: "/assets/images/tours.png", name: "Wander Across Mexico" },
   { id: 2, image: "/assets/images/tours1.png", name: "Wander To Vietnam" },
   { id: 3, image: "/assets/images/tours2.png", name: "Wander Across Romania" },
