@@ -7,9 +7,6 @@ import Moretours from "./moretours";
 import Reviews from "./reviews";
 import Question from "./question";
 import { Link } from 'react-router-dom';
-// import Tourist from "./tourist";
-
-
 
 const Home = () => {
   return (
@@ -18,34 +15,6 @@ const Home = () => {
               bg-cover bg-center relative bg-no-repeat">
         <div className="w-full h-full bg-gradient-to-b from-[#1E365C00] via-[#1E365C4D] to-[#1E365CFF]">
           <div className="container relative">
-            {/* <div className="flex  items-center justify-between px-4 sm:px-6 md:px-8">
-              <div className="flex pt-[30px] w-full max-w-[155px] md:max-w-[255px]">
-              <Link to="/">
-    <img src="/assets/images/logo.png" alt="logo" />
-  </Link>
-              </div>
-              <div className="hidden xl:flex justify-center w-full pt-[46px]">
-                <ul className="flex gap-[30px] text-white text-[18px] font-[500] font-inter">
-                  <li><Link to="/tours">TOURS</Link></li>
-                  <li>ABOUT US</li>
-                  <li>OUR STYLE</li>
-                  <li>PRIVATE TOURS</li>
-                  <li>PAST TOURS</li>
-                  <li>CONTACT US</li>
-                </ul>
-              </div>
-              <div className="hidden xl:flex pt-[60px] gap-[20px]">
-                <HiOutlineShoppingBag className="text-white text-[50px] py-[10px] rounded-full bg-[#D6D6D64D]" />
-                <button className="text-white text-[18px] font-[500] bg-[#1E365C] hover:bg-[#C0C0C0]
-     py-[10px] px-[30px] rounded-full font-inter">
-                  Login
-                </button>
-              </div>
-              <button className=" justify-between xl:hidden text-green-700 text-3xl">
-                <FiMenu />
-              </button>
-            </div> */}
-
             <div
               className="
     flex flex-col md:flex justify-center items-center gap-3
@@ -180,7 +149,6 @@ const Home = () => {
       <Moretours />
       <Reviews />
       <Question/>
-      {/* <Tourist /> */}
     </>
   )
 }
