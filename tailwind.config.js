@@ -7,21 +7,18 @@ export default {
   theme: {
     container: {
       center: true,
-      // maxWidth: {
-      //   DEFAULT: "500px",
-      // },
+      maxWidth: {
+        DEFAULT: "1920px",
+      },
       screens: {
         sm: "640px",
         md: "768px",
         lg: "1024px",
         xl: "1280px",
-        "2xl": "1792px"
+        "2xl": "1920px",
       },
       padding: {
-        DEFAULT: "0",
-        //  lg: "2rem",
-        //  "xl": "3rem",
-        //  "2xl": "4rem"
+        DEFAULT: "20px",
       },
     },
     extend: {

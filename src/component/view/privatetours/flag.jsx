@@ -1,0 +1,32 @@
+import React from 'react'
+
+const Flag = ({ Flags }) => {
+  return (
+    <>
+      <div className="container mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 px-4 sm:px-6 xl:px-0 py-8">
+
+        {Flags.map((flagg) => (
+          <div
+            key={flagg.id}
+            className="w-full max-w-[325px] min-w-0 mx-auto border border-gray-200 rounded-[10px] p-6 sm:p-8 flex flex-col items-center"
+          >
+
+            <img
+              src={flagg.image}
+              alt={flagg.description}
+              className="w-[100px] object-cover"
+            />
+
+            <h2 className="text-[18px] sm:text-[24px] font-inter pt-[30px] text-center break-words">
+              {flagg.Name}
+            </h2>
+
+          </div>
+        ))}
+
+      </div>
+    </>
+  )
+}
+
+export default Flag

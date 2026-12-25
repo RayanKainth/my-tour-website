@@ -1,4 +1,52 @@
 import React from 'react'
+import CardSection from './cardsection'
+import Flag from './flag'
+
+const Cards = [
+  { id: 1, image:"assets/private_tours/niche1.png", description:"Portrait photography"},
+  { id: 2, image:"assets/private_tours/niche2.png", description:"Abondoned buildings"},
+  { id: 3, image:"assets/private_tours/niche2.png", description:"Textile/Crafts"},
+  { id: 4, image:"assets/private_tours/niche1.png", description:"Photography workshops"},
+  { id: 5, image:"assets/private_tours/niche5.png", description:"Wellness/spa"},
+  { id: 6, image:"assets/private_tours/niche6.png", description:"Yoga/meditation retreats"},
+  { id: 7, image:"assets/private_tours/niche7.png", description:"Advanture/hiking"},
+  { id: 8, image:"assets/private_tours/niche7.png", description:"Biking"},
+  { id: 9, image:"assets/private_tours/niche9.png", description:"Marathon/running"},
+  { id: 10, image:"assets/private_tours/niche10.png", description:"Food/drink"},
+  { id: 11, image:"assets/private_tours/niche11.png", description:"History"},
+  { id: 12, image:"assets/private_tours/niche12.png", description:"General sightseeing"},
+]
+const Flags = [
+  { id: 1, image:"assets/private_tours/flag1.png", Name:"India"},
+  { id: 2, image:"assets/private_tours/flag2.png", Name:"Vietnam"},
+  { id: 3, image:"assets/private_tours/flag3.png", Name:"Thailand"},
+  { id: 4, image:"assets/private_tours/flag4.png", Name:"Cambodia"},
+  { id: 5, image:"assets/private_tours/flag5.png", Name:"Nepal"},
+  { id: 6, image:"assets/private_tours/flag27.png", Name:"Morocco"},
+  { id: 7, image:"assets/private_tours/flag6.png", Name:"Maldives"},
+  { id: 8, image:"assets/private_tours/flag7.png", Name:"Egypt"},
+  { id: 9, image:"assets/private_tours/flag8.png", Name:"Mexico"},
+  { id: 10, image:"assets/private_tours/flag9.png", Name:"Peru"},
+  { id: 11, image:"assets/private_tours/flag10.png", Name:"Ecuador"},
+  { id: 12, image:"assets/private_tours/flag11.png", Name:"Romania"},
+  { id: 13, image:"assets/private_tours/flag12.png", Name:"Portugal"},
+  { id: 14, image:"assets/private_tours/flag13.png", Name:"Spain"},
+  { id: 15, image:"assets/private_tours/flag14.png", Name:"Iceland"},
+  { id: 16, image:"assets/private_tours/flag15.png", Name:"Bosnia"},
+  { id: 17, image:"assets/private_tours/flag16.png", Name:"Montenegro"},
+  { id: 18, image:"assets/private_tours/flag17.png", Name:"georgia"},
+  { id: 19, image:"assets/private_tours/flag18.png", Name:"Armania"},
+  { id: 20, image:"assets/private_tours/flag19.png", Name:"Turkey"},
+  { id: 21, image:"assets/private_tours/flag20.png", Name:"Greece"},
+  { id: 22, image:"assets/private_tours/flag21.png", Name:"Iraq"},
+  { id: 23, image:"assets/private_tours/flag22.png", Name:"Jordan"},
+  { id: 24, image:"assets/private_tours/flag23.png", Name:"Kyrgyzstan"},
+  { id: 25, image:"assets/private_tours/flag24.png", Name:"Uzbekistan"},
+  { id: 26, image:"assets/private_tours/flag25.png", Name:"Tajikistan"},
+  { id: 27, image:"assets/private_tours/flag26.png", Name:"Turkmenistan"},
+]
+
+
 
 const Privatetour = () => {
   return (
@@ -14,7 +62,7 @@ const Privatetour = () => {
         />
 
         <div className="container relative z-10 px-4 sm:px-6 xl:px-0 pt-10 md:pt-16 lg:pt-20 pb-16 md:pb-24 lg:pb-28">
-          <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between md:gap-10">
+          <div className=" container flex flex-col gap-6 md:flex-row md:items-start md:justify-between md:gap-10">
             <p className="font-inter font-bold text-white text-4xl sm:text-5xl lg:text-[64px] lg:leading-none w-full md:w-1/2 text-center md:text-left">
             PRIVATE TOURS BY <br /> WANDERING EARL TOURS
             </p>
@@ -28,7 +76,7 @@ const Privatetour = () => {
           <img
             src="/assets/our_style_images/style11.png"
             alt="Travelers on a Wandering Earl tour"
-            className="mt-8 md:mt-10 w-full h-auto"
+            className="container mt-8 md:mt-10 w-full h-auto"
           />
         </div>
       </div>
@@ -64,6 +112,57 @@ const Privatetour = () => {
 </div>
 </div>
       
+      <div className='container pt-[285px]'>
+        <div className='max-w-[794px] mx-auto pb-[40px]'>
+          <p className='font-inter font-bold text-[40px] flex justify-center'>NICHES</p>
+           <p className='font-inter text-[24px]'>Some of the niches that we’ve organized private tours around include:</p>
+        </div>
+        <div>
+        <CardSection Cards={Cards} />
+        </div>
+      </div>
+
+      <div className='container pt-[285px]'>
+        <div className='max-w-[794px] mx-auto pb-[40px]'>
+          <p className='font-inter font-bold text-[40px] flex justify-center'>COUNTRIES</p>
+           <p className='font-inter text-[24px]'>Some of the countries we’ve organized private tours to include:</p>
+        </div>
+        <div>
+        <Flag Flags={Flags}/>
+        </div>
+      </div>
+
+
+      
+      <div className="container mx-auto px-5 pt-16 sm:pt-20 md:pt-24 xl:pt-[120px]">
+  <div className="bg-[#E9482B] relative flex flex-col lg:flex-row items-center lg:items-start gap-8 lg:gap-0 px-6 pt-12 sm:px-10 lg:p-[60px] xl:p-[70px] 2xl:p-[100px] rounded-[24px] rounded-tr-[100px] sm:rounded-tr-[200px] lg:rounded-tr-[500px] 2xl:rounded-tr-[800px]">
+
+    {/* Text */}
+    <div className="relative z-10 w-full lg:max-w-[55%] 2xl:max-w-[910px]">
+      <p className="text-white font-inter font-bold uppercase text-[18px] leading-[26px] sm:text-[22px] sm:leading-[32px] lg:text-[24px] lg:leading-[34px] xl:text-[32px] xl:leading-[44px] 2xl:text-[40px] 2xl:leading-[56px]">
+        If you have any questions, simply get in touch. We're here to help
+        and we always reply quickly.
+      </p>
+
+      <button className="mt-5 bg-[#1E365C] text-white font-inter text-[13px] font-semibold px-6 py-2 rounded-full hover:bg-[#29466F] transition-colors">
+        Contact Us
+      </button>
+    </div>
+
+    {/* Image */}
+    <div className="w-full lg:max-w-[600px] flex justify-center">
+      <img
+        src="/assets/our_style_images/man.png"
+        alt="Traveler with luggage"
+        className="w-full max-w-[260px] sm:max-w-[320px] h-auto lg:absolute lg:bottom-0 lg:right-6 lg:h-[115%] lg:w-auto lg:max-w-[40%] lg:object-contain lg:object-bottom 2xl:bottom-auto 2xl:top-0 2xl:right-24 2xl:h-full 2xl:max-w-[600px] 2xl:scale-[1.5]"
+      />
+    </div>
+
+  </div>
+</div>
+
+
+
     </>
   )
 }

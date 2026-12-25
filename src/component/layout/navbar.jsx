@@ -32,7 +32,7 @@ const Navbar = () => {
     { name: "ABOUT US", path: "/about" },
     { name: "OUR STYLE", path: "/ourstyle" },
     { name: "PRIVATE TOURS", path: "/privatetours" },
-    { name: "PAST TOURS", path: "/past-tours" },
+    { name: "PAST TOURS", path: "/pasttours" },
     { name: "CONTACT US", path: "/contact" },
   ];
 

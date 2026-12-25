@@ -12,7 +12,7 @@ const Index = () => {
       >
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 opacity-[0.06] mix-blend-overlay"
+          className=" pointer-events-none absolute inset-0 opacity-[0.06] mix-blend-overlay"
         />
 
         <div className="container relative z-10 px-4 sm:px-6 xl:px-0 pt-10 md:pt-16 lg:pt-20 pb-16 md:pb-24 lg:pb-28">
@@ -23,7 +23,7 @@ const Index = () => {
             <p className="text-white font-inter text-base sm:text-lg lg:text-[20px] lg:leading-8 w-full md:w-1/2">
               Incredible, small-group tours that are anything but typical. Get to the heart of your destination.
               Interact with local people and their communities. Learn about their culture. Visit destinations
-              that a regular group tour can’t visit. <br /> 
+              that a regular group tour can’t visit. <br />
               Travel with us, as a friend.
             </p>
           </div>
@@ -123,132 +123,109 @@ const Index = () => {
         </div>
       </div>
 
-     
-<div className="grid grid-cols-1 lg:grid-cols-2 pt-10 sm:pt-16">
 
-<div className="relative flex">
-  <img
-    src="/assets/our_style_images/style8.png"
-    alt=""
-    className="absolute inset-0 h-full w-full object-cover"
-  />
-
-  <div className="relative z-10 flex flex-col justify-end px-4 py-8 sm:px-8 sm:py-10 lg:px-10 lg:py-12 font-inter">
-    <h2 className="text-2xl sm:text-3xl lg:text-[40px] lg:leading-[48px] font-bold">
-      <span className="text-white">NO </span>
-      <span className="text-[#E9482B]">COOKIE-CUTTER </span>
-      <span className="text-white">TRIPS.</span>
-    </h2>
-
-    <div className="mt-4 sm:mt-5 flex flex-col gap-4 sm:gap-6 max-w-[742px]">
-      <p className="text-white text-sm leading-6 sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8 font-inter">
-        We make a point of handcrafting every trip we offer, which is why we can say with pride that
-        no two tours we offer are the same. Every time we sit down to make an itinerary for a tour,
-        we build it from the ground up. We choose the ideal route, best lodgings, most rewarding activities,
-        tastiest restaurants, and more, that will all lead to the most extraordinary trip possible.
-      </p>
-
-      <p className="text-white text-sm leading-6 sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8 font-inter">
-        We also allow for flexibility on the spot, so if we see something fantastic happening
-        (ever been to an Indian wedding?) we can stop and join in the fun without worrying
-        that we’ll be “off-schedule.”
-      </p>
-
-      <p className="text-white text-sm leading-6 sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8 font-inter">
-        It’s for these reasons that we don’t make contracts with hotels, restaurants, and tourist sites
-        like so many other operators. We want to have the freedom to offer the absolute best trip,
-        and we want to make sure it’s not just what you expected, but so much more.
-      </p>
-    </div>
-  </div>
-</div>
-
-<div className="relative min-h-[500px] sm:min-h-[600px] lg:min-h-0">
-
-  <img
-    src="/assets/our_style_images/style9.png"
-    alt="Travelers together on tour"
-    className="absolute inset-0 h-full w-full object-cover"
-  />
-
-  <div className="absolute inset-0 bg-black/30"></div>
-
-  <div className="relative z-10 flex h-full flex-col justify-end px-4 py-8 sm:px-8 sm:py-10 lg:px-10 lg:py-12 font-inter">
-
-    <h2 className="text-2xl sm:text-3xl lg:text-[40px] lg:leading-[48px] font-bold pl-[60px]">
-      <p className='text-white'>SAFETY</p>
-    </h2>
-
-    <div className="mt-4 sm:mt-5 flex flex-col gap-4 sm:gap-6 max-w-[742px] mx-auto">
-      <p className="text-white text-sm leading-6 sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8 font-inter">
-      Safety is not something we take lightly. When you travel with Wandering Earl Tours, you can be confident that the safety of every traveler, every team member and the local populations is our top priority…always.
-      </p>
-      <p className='text-white text-sm leading-6 sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8 font-inter'>Every tour is led by one of our amazing Expert Tour Leaders who is there to ensure your trip runs smoothly and safely. These leaders are with you throughout your experience and are highly skilled in handling all kinds of situations. They also work side by side with our fantastic team of local contacts who offer a level of expertise that ensures any situation can be handled quickly and properly.</p>
-    </div>
-
-  </div>
-</div>
-
-</div>
-
-
-    <div className="container mx-auto px-5 pt-16 sm:pt-20 md:pt-24 xl:pt-[120px]">
-      <div
-        className="
-          relative bg-[#E9482B] max-w-[1760px] mx-auto
-          rounded-tl-[12px] rounded-bl-[12px] rounded-br-[12px]
-          rounded-tr-[80px] sm:rounded-tr-[140px] md:rounded-tr-[300px] lg:rounded-tr-[500px] xl:rounded-tr-[800px]
-          md:min-h-[240px] lg:min-h-[276px]
-        "
-      >
-        {/* Text */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 pt-10 sm:pt-16">
         <div
-          className="
-            relative z-20
-            px-5 pt-8 pb-2 sm:px-8 sm:pt-10
-            md:w-[58%] md:py-10 md:pl-8 md:pr-4
-            lg:w-[55%] lg:pl-12 lg:py-[55px]
-            xl:pl-[65px] xl:pr-5 xl:max-w-[650px] xl:w-auto
-          "
+          className="flex min-h-[560px] flex-col justify-end bg-cover bg-center bg-no-repeat px-5 pb-8 pt-44 sm:min-h-[640px] sm:px-8 sm:pb-10 sm:pt-52 lg:min-h-[720px] lg:px-12 lg:pb-14 lg:pt-64 font-inter"
+          style={{
+            backgroundImage:
+              "linear-gradient(to bottom, rgba(16,42,78,0.05) 0%, rgba(14,36,68,0.18) 32%, rgba(10,26,52,0.62) 58%, rgba(7,18,38,0.92) 78%, rgba(5,14,30,0.97) 100%), url('/assets/our_style_images/style8.png')",
+          }}
         >
-          <p className="text-white font-inter font-bold uppercase text-[15px] leading-[22px] sm:text-[17px] sm:leading-6 md:text-[18px] md:leading-[25px] lg:text-[20px] lg:leading-[27px] xl:text-[22px] xl:leading-[29px]">
-            If you have any questions, simply get in touch. We're here to help
-            and we always reply quickly.
-          </p>
+          <h2 className="text-2xl sm:text-3xl lg:text-[40px] lg:leading-[48px] font-bold">
+            <span className="text-white">NO </span>
+            <span className="text-[#E9482B]">COOKIE-CUTTER </span>
+            <span className="text-white">TRIPS.</span>
+          </h2>
 
-          <button className="mt-5 bg-[#1E365C] text-white font-inter text-[13px] font-semibold px-6 py-2 rounded-full hover:bg-[#29466F] transition-colors">
-            Contact Us
-          </button>
+          <div className="mt-4 sm:mt-5 flex max-w-[742px] flex-col gap-4 sm:gap-6">
+            <p className="text-sm leading-6 text-white sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8">
+              We make a point of handcrafting every trip we offer, which is why we can say with pride that
+              no two tours we offer are the same. Every time we sit down to make an itinerary for a tour,
+              we build it from the ground up. We choose the ideal route, best lodgings, most rewarding activities,
+              tastiest restaurants, and more, that will all lead to the most extraordinary trip possible.
+            </p>
+            <p className="text-sm leading-6 text-white sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8">
+              We also allow for flexibility on the spot, so if we see something fantastic happening
+              (ever been to an Indian wedding?) we can stop and join in the fun without worrying
+              that we’ll be “off-schedule.”
+            </p>
+            <p className="text-sm leading-6 text-white sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8">
+              It’s for these reasons that we don’t make contracts with hotels, restaurants, and tourist sites
+              like so many other operators. We want to have the freedom to offer the absolute best trip,
+              and we want to make sure it’s not just what you expected, but so much more.
+            </p>
+          </div>
         </div>
 
-        {/* Image: stacked under text on mobile, pinned right and overlapping the top edge from md up */}
         <div
-          className="
-            relative z-10 w-full h-[220px] sm:h-[260px]
-            md:absolute md:right-0 md:bottom-0 md:top-[-32px]
-            md:w-[42%] md:h-auto
-            lg:top-[-40px] lg:w-[42%]
-            xl:top-[-48px] xl:w-[45%]
-          "
+          className="flex min-h-[560px] flex-col justify-end bg-cover bg-center bg-no-repeat px-5 pb-8 pt-44 sm:min-h-[640px] sm:px-8 sm:pb-10 sm:pt-52 lg:min-h-[720px] lg:px-12 lg:pb-14 lg:pt-64 font-inter"
+          style={{
+            backgroundImage:
+              "linear-gradient(to bottom, rgba(16,42,78,0.05) 0%, rgba(14,36,68,0.18) 32%, rgba(10,26,52,0.62) 58%, rgba(7,18,38,0.92) 78%, rgba(5,14,30,0.97) 100%), url('/assets/our_style_images/style9.png')",
+          }}
         >
-          <img
-            src="/assets/our_style_images/style10.png"
-            alt="Traveler with luggage"
-            className="absolute inset-0 h-full w-full object-contain object-bottom md:object-right-bottom"
-          />
+          <h2 className="text-2xl font-bold text-white sm:text-3xl lg:text-[40px] lg:leading-[48px]">
+            SAFETY
+          </h2>
+
+          <div className="mt-4 sm:mt-5 flex max-w-[742px] flex-col gap-4 sm:gap-6">
+            <p className="text-sm leading-6 text-white sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8">
+              Safety is not something we take lightly. When you travel with Wandering Earl Tours, you can be confident that the safety of every traveler, every team member and the local populations is our top priority…always.
+            </p>
+            <p className="text-sm leading-6 text-white sm:text-base sm:leading-7 lg:text-[20px] lg:leading-8">
+              Every tour is led by one of our amazing Expert Tour Leaders who is there to ensure your trip runs smoothly and safely. These leaders are with you throughout your experience and are highly skilled in handling all kinds of situations. They also work side by side with our fantastic team of local contacts who offer a level of expertise that ensures any situation can be handled quickly and properly.
+            </p>
+          </div>
         </div>
       </div>
-    </div>
 
 
-    <div className="container max-w-[1480px] pt-[100px] mx-auto max-xl:px-5">
-      <p className="text-[120px] font-inter font-bold">Tours</p>
-  <div className="grid grid-cols-1 justify-items-center lg:grid-cols-2 xl:grid-cols-3 pt-[50px] lg:pt-[30px] gap-[30px] lg:gap-1">
-    {ToursData.map((tour) => (
-      <TourProps key={tour.id} tour={tour} />
-    ))}
-  </div>
-</div>
+      <div className="container px-5 pt-16 sm:pt-20 md:pt-24 xl:pt-[120px]">
+        <div
+          className="
+          bg-[#E9482B] relative p-[70px] flex items-start 2xl:p-[100px] rounded-tl-[24px] rounded-tr-[800px] rounded-bl-[24px] rounded-br-[24px]
+        "
+        >
+          {/* Text */}
+          <div
+            className="
+            max-w-[910px]  w-full
+          "
+          >
+            <p className="text-white font-inter font-bold uppercase text-[15px] leading-[22px] sm:text-[17px] sm:leading-6 md:text-[18px] md:leading-[25px] lg:text-[20px] 2xl:leading-[56px] xl:text-[40px] xl:leading-[29px]">
+              If you have any questions, simply get in touch. We're here to help
+              and we always reply quickly.
+            </p>
+
+            <button className="mt-5 bg-[#1E365C] text-white font-inter text-[13px] font-semibold px-6 py-2 rounded-full hover:bg-[#29466F] transition-colors">
+              Contact Us
+            </button>
+          </div>
+
+          {/* Image: stacked under text on mobile, pinned right and overlapping the top edge from md up */}
+
+          <div className="max-w-[600px] w-full flex ">
+
+            <img
+              src="/assets/our_style_images/man.png"
+              alt="Traveler with luggage"
+              className="absolute  h-full right-24 top-0 scale-[1.5] max-w-[600px]"
+            />
+          </div>
+
+        </div>
+      </div>
+
+
+      <div className="container max-w-[1480px] pt-[100px] mx-auto max-xl:px-5">
+        <p className="text-[120px] font-inter font-bold">Tours</p>
+        <div className="grid grid-cols-1 justify-items-center lg:grid-cols-2 xl:grid-cols-3 pt-[50px] lg:pt-[30px] gap-[30px] lg:gap-1">
+          {ToursData.map((tour) => (
+            <TourProps key={tour.id} tour={tour} />
+          ))}
+        </div>
+      </div>
 
     </>
   )
