@@ -21,10 +21,10 @@ const Navbar = () => {
     : "relative bg-[#1E365C]";
 
   // Navigation text color
-  const textColor = isAbout ? "text-[#777777]" : "text-white";
-
+  const textColor = "text-white";
+  
   // Mobile menu background
-  const mobileMenuBg = isAbout ? "bg-white" : "bg-[#1E365C]";
+  const mobileMenuBg = "bg-[#1E365C]";
 
   // Navigation links
   const navLinks = [
@@ -94,7 +94,7 @@ const Navbar = () => {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className={`lg:hidden ${isAbout ? "text-[#1E365C]" : "text-white"} text-[30px]`}
+            className={`lg:hidden text-white text-[30px]`}
             aria-label="Toggle navigation menu"
             aria-expanded={menuOpen}
           >
